@@ -17,12 +17,12 @@ course. The submitted report prose must be written by the student.
    (index year 450–780), edge layers (marriage, descent, sibling, co-office,
    association), and region labels (index-address coordinates).
 2. Wrote and debugged the SQL and Python scripts in `code/`.
-3. Ran the analysis and produced the tables in `artifacts/` and `artifacts/final_numbers.md`.
+3. Ran the analysis and produced the tables.
 4. Produced the figures in `figures/`.
 
 ## What the student must do
 
-- Re-run the pipeline and check the numbers in `artifacts/final_numbers.md`.
+- Re-run the pipeline and check the numbers.
 - Read the sources and the historiography; verify that the interpretation is
   defensible.
 - Write every sentence of the report. AI-generated prose must not appear in the
