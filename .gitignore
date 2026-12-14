@@ -1,0 +1,15 @@
+# data
+data/raw/cbdb/*.sqlite3
+data/raw/cbdb/*.zip
+
+# debug output
+artifacts/*.png
+
+# python
+__pycache__/
+*.pyc
+.venv/
+
+# os
+.DS_Store
+Thumbs.db
